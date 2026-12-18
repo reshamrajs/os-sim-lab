@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "OS-Sim Lab"
+abstract: "Interactive OS simulator: CPU scheduling Gantt charts, page replacement and Banker's algorithm, with practice mode."
+authors:
+  - family-names: Shivwanshi
+    given-names: "Resham Raj"
+    affiliation: "School of Computer Science, UPES, Dehradun, India"
+repository-code: "https://github.com/reshamrajs/os-sim-lab"
+url: "https://reshamrajs.github.io/os-sim-lab/"
+keywords:
+  - "bankers-algorithm"
+  - "cpu-scheduling"
+  - "education"
+  - "operating-systems"
+  - "page-replacement"
+  - "simulator"
