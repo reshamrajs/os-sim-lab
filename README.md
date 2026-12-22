@@ -10,6 +10,8 @@ work out a problem and have it marked instantly.
 
 No install, no build step, no tracking. It runs in any browser, including phones.
 
+[![OS-Sim Lab screenshot: process table and Gantt chart](preview.png)](https://reshamrajs.github.io/os-sim-lab/)
+
 ## What's inside
 
 ### CPU scheduling
